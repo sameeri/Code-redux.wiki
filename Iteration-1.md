@@ -129,3 +129,12 @@ export function vendingMachine(state = initialState, action) {
 }
 
 ```
+
+.babelrc
+```json
+
+{
+  "presets": ["es2015"]
+}
+
+```
