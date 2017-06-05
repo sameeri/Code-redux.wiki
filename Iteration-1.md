@@ -1,3 +1,13 @@
+shell
+
+```sh
+mkdir understandRedux
+cd understandRedux
+yarn add redux babel-cli
+yarn add babel-preset-es2015
+npm start
+```
+
 actionTypes
 
 ```js
