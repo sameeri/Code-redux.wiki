@@ -97,6 +97,14 @@ And flux enables to think about the system like that.
 
 It makes the system predictable.
 
+Thus to make this happen, you have:
+
+* Dispatcher
+* Stores
+* Actions
+* Action Creators
+* Views
+* Controller Views
 
 ### Confusion
 
