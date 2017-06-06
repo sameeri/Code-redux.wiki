@@ -126,6 +126,15 @@ And not having enough examples to represent and teach how to think about this sy
 
 To make sense of a model and build out applications is really really hard.
 
+You have to use the approach to build a system and then you come across various issues that are potential questions to you as an engineer.
+
+Then what happens if you don't find answers.
+
+One of wwo things can happen.
+
+* You are frustrated and give up. And curse everything.
+* You invent your own mechanisms.
+
 ### Community : The rise of flux-like models
 
 When something is abstract and people do not have a good grasp of a model, and there are no constraints, people will try to make things simpler. At least in their heads.
@@ -136,6 +145,6 @@ Thus arose a set of models on the web, each bringing in their own thinking, as a
 
 
 
-
+### redux
 
 
