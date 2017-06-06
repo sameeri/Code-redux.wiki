@@ -106,6 +106,10 @@ Thus to make this happen, you have:
 * Views
 * Controller Views
 
+Each of this is a keyword. It means something. It has a certain role in the system.
+
+And we need to figure how to fit the pieces together.
+
 ### Confusion
 
 Flux - An approach/pattern/mental model or a framework?
@@ -142,7 +146,6 @@ When something is abstract and people do not have a good grasp of a model, and t
 Some people like to make it available to other people as well.
 
 Thus arose a set of models on the web, each bringing in their own thinking, as an improvement to the flux model.
-
 
 
 ### redux
