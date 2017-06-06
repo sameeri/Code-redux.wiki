@@ -72,3 +72,62 @@ Flux is a strategy to build application architecture using react.
 Since teams inside Facebook are using react. Now they need to come with a mental model. 
 
 Absolutely necessary inside any team.
+
+It introduced to the world flux to the world like this:
+
+> Flux is the application architecture that Facebook uses for building client-side web applications. It complements React's composable view components by utilizing a unidirectional data flow. It's more of a pattern rather than a formal framework, and you can start using Flux immediately without a lot of new code.
+
+### The flux concepts
+
+What flux is - is a way. An approach. A mental model. A pattern. However you want to think about it.
+
+With each model/pattern you have to introduce concepts.
+
+And the concepts maps to words.
+
+The set of concepts becomes a vocabulary.
+
+Each concept also represents responsibilities.
+
+In this context, the approach taken by the flux team is: How does data flow in an application?
+
+They said - it is a unidirectional data flow.
+
+And flux enables to think about the system like that. 
+
+It makes the system predictable.
+
+
+### Confusion
+
+Flux - An approach/pattern/mental model or a framework?
+
+This is an initial question that propped up in ever developer's mind.
+
+Since there was a github repository that mapped to some concepts. 
+
+For instance, you could use the Dispatcher, from the flux library.
+
+And the examples demonstrated the usage of the library.
+
+There was no ecosystem that had developed yet and the docs used certain terms and the examples used other terms.
+
+An instance of this is the word 'actions' and the file that contained the set of actions as 'constants'.
+
+And not having enough examples to represent and teach how to think about this system as a whole.
+
+To make sense of a model and build out applications is really really hard.
+
+### Community : The rise of flux-like models
+
+When something is abstract and people do not have a good grasp of a model, and there are no constraints, people will try to make things simpler. At least in their heads.
+
+Some people like to make it available to other people as well.
+
+Thus arose a set of models on the web, each bringing in their own thinking, as an improvement to the flux model.
+
+
+
+
+
+
