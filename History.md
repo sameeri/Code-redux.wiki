@@ -21,7 +21,38 @@ Everyone was excited. There were a lot of jobs. A lot of demand. A lot of cool t
 
 React came about and introduced new ideas, new paradigms. 
 
+React said - Okay! There are many parts to a user interface. We think in terms of components. You can think of react as the `View` of the MVC.
+
 Although the concept of a component was nothing new, react's docs showed how to think in terms of components.
 
 It gave a technique - Virtual DOM and showed how minimal updates to the DOM could improve the performance of the web.
 
+React said - Components are just JavaScript objects. But you don't need to write JavaScript. Here's a DSL of sorts. JSX.
+
+And now you can think of your code in familiar HTML.
+
+I will convert the JSX for you into the JavaScript.
+
+React became a thing.
+
+Everyone started looking at React.
+
+It became the cool kid in the town. 
+
+Obviously for two reasons:
+
+* The ideas it brought along to the table
+* It being a Facebook library.
+
+
+### The dawn of Facebook open source adoption
+
+Facebook's react created waves.
+
+Everyone studied react. 
+
+The cycle followed. Books, courses and stuff like that.
+
+A big question however for any engineer using new things, languages, technologies, tools is - how do i design and architect systems and applications?
+
+ 
