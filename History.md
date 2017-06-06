@@ -55,4 +55,9 @@ The cycle followed. Books, courses and stuff like that.
 
 A big question however for any engineer using new things, languages, technologies, tools is - how do i design and architect systems and applications?
 
- 
+This is a challenge.
+
+The biggest question is - How do i articulate various responsibilities viz. data fetches, application data, various other responsibilities, if i start using react.
+
+### Flux
+
