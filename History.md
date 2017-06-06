@@ -112,7 +112,7 @@ Flux - An approach/pattern/mental model or a framework?
 
 This is an initial question that propped up in ever developer's mind.
 
-Since there was a github repository that mapped to some concepts. 
+Since there was a github repository that mapped to some concepts, but facebook talked about/advertised flux as a pattern.
 
 For instance, you could use the Dispatcher, from the flux library.
 
