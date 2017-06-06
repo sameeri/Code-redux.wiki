@@ -61,3 +61,14 @@ The biggest question is - How do i articulate various responsibilities viz. data
 
 ### Flux
 
+Facebook Engineers are no different from other engineers. They are human beings.
+
+They would definitely have the same questions - how do we architect our applications.
+
+One day, at a conference, Jing Chen introduced - Flux. 
+
+Flux is a strategy to build application architecture using react.
+
+Since teams inside Facebook are using react. Now they need to come with a mental model. 
+
+Absolutely necessary inside any team.
