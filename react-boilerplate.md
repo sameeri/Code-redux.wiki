@@ -20,7 +20,7 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 * http://jamesknelson.com/learn-raw-react-no-jsx-flux-es6-webpack/
 
-
+* https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0
 
 
 ### Tools
