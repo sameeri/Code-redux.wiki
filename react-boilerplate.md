@@ -10,7 +10,11 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 * https://github.com/react-boilerplate/react-boilerplate
 
+* http://redux.js.org/
+
 * https://github.com/petehunt/react-howto
+
+* http://javascriptplayground.com/blog/2016/02/the-react-webpack-tooling-problem/
 
 * https://github.com/react-boilerplate/react-boilerplate/blob/master/docs/general/introduction.md
 
