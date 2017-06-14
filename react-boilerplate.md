@@ -8,7 +8,7 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 ### Reading list
 
-* https://github.com/react-boilerplate/react-boilerplate
+* https://github.com/react-boilerplate/react-boilerplate#features
 
 * http://redux.js.org/
 
