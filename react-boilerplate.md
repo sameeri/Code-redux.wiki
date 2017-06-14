@@ -1,11 +1,10 @@
-
-
-
-
-
+Saibaba Vinayakaya Namaha! Saraswati devi
 
 ### Introduction
 
+* Not for beginners
+* Amalgamation of ideas, approaches, tools, processes, best practices
+* Reading material
 
 ### Reading list
 
